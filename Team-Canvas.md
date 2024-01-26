@@ -4,7 +4,8 @@ Voorafgaand aan het uitwerken van deze leertaak hebben we ons in deze sprint ger
 
 **Team Canvas voor sprint 18**
 
-<img width="800" alt="Schermafbeelding 2024-01-12 om 13 18 41" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/72f6dc45-affc-4311-9a9a-c35f26162812">
+<img width="800" alt="Schermafbeelding 2024-01-12 om 13 18 41" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/9561cbcf-0b10-4070-b0c9-8e1d92ca81e9">
+
 
 ### Rolverdeling
 
