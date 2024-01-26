@@ -4,7 +4,7 @@ Tijdens de initiële testfase van mijn pagina ontdekte ik dat mijn scores voor p
 
 _Testresultaat 1e keer:_
 
-<img width="700" alt="Schermafbeelding 2024-01-24 om 10 33 46" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/5bf671e3-e43c-4bde-b476-3e7bc0d4848d">
+<img width="800" alt="Schermafbeelding 2024-01-24 om 10 33 46" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/5c978000-2d17-4422-81a2-14d1b3e0f4d8">
 
 ### Prestatieverbeteringen
 
@@ -52,7 +52,7 @@ Na deze aanpassingen heb ik opnieuw getest en behaalde ik aanzienlijk verbeterde
 
 _Testresultaat 2e keer:_
 
-<img width="700" alt="Schermafbeelding 2024-01-24 om 11 15 37" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/4fd97479-5b43-40b3-b696-fd2b37b29da5">
+<img width="800" alt="Schermafbeelding 2024-01-24 om 11 15 37" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/9dd6cd50-d949-4a33-914e-17925a71252b">
 
 _Bekijk [hier](https://lets-jam-webapplicatie-xi.vercel.app/tournaments/1) de Current Tournament pagina!_
  
