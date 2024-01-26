@@ -7,7 +7,7 @@ Welcome to the wiki of our project! We are Rosa, Luuk, Ralph, Siem, and Sascha �
 ### Our Web-App
  
 Visit our website: [Link to the Commentary Tool](https://lets-jam-webapplicatie-xi.vercel.app/)
- 
+
 Explore an intuitive user experience with features such as:
  
 1. **Homepage Overview:**
