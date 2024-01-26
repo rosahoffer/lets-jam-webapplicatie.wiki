@@ -24,16 +24,16 @@ Oorspronkelijk was het plan om het product alleen te bouwen voor tabletformaat. 
 
 Hieronder zie je een impressie van het dashboard op desktop en tablet formaat:
 
-<img width="800" alt="Schermafbeelding 2024-01-12 om 15 08 46" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/b4cfb62d-cefd-4d8e-ba3a-b6db7b496b90">
+<img width="800" alt="Schermafbeelding 2024-01-12 om 15 08 46" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/1185e99e-def6-4147-bcc8-bab54be4fa9d">
 
 ### Mobile Design
 
 Voor het ontwerpen van het mobiele dashboard heb ik een slider gebruikt om de onderwerpen te verdelen: wedstrijd informatie, samenvattingen en statistieken. Hier zijn de zero states ontworpen voor elk onderwerp. Zie hieronder:
 
-<img width="800" alt="Schermafbeelding 2024-01-12 om 15 01 22" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/6e09e557-6107-481e-8feb-288807ef187c">
+<img width="800" alt="Schermafbeelding 2024-01-12 om 15 01 22" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/afbb373a-7c7b-46a8-b5f6-0c2d117bd9e2">
 
 Vervolgens heb ik de wedstrijdinformatie opgedeeld in teams en spelers. Op de samenvattingpagina heb ik een legenda geschetst om de betekenis van de kleuren uit te leggen. Hieronder worden de goals, assists, blocks en turnovers weergegeven met een volumebalk. De statistiekenpagina heb ik vergelijkbaar gehouden met het origineel, en ik heb de knop "Add Points" toegevoegd die leidt naar de scorekeeperpagina. Hier is een impressie van wat ik heb ontworpen:
 
-<img width="800" alt="Schermafbeelding 2024-01-12 om 15 10 24" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/5d4f6bce-a09a-43d4-bd64-d645a2cf2d0a">
- 
+<img width="800" alt="Schermafbeelding 2024-01-12 om 15 10 24" src="https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/296ae384-1db9-40a0-acc2-02c5f20aa280">
+
 Wil je een inkijkje in het Figma-bestand bekijken, klik dan [hier](https://www.figma.com/file/uojN8UrZNHsmxSg45CbTPa/Responsive-Dashboard-Ulti.TV?type=design&node-id=0%3A1&mode=design&t=oOj50TKJbhZWvdXx-1).
